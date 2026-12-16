@@ -1,4 +1,5 @@
 import "./App.css";
+import ContactPage from "./ContactPage";
 import HomePage from "./HomePage";
 import MenuPage from "./MenuPage";
 
@@ -7,6 +8,7 @@ function App() {
     <>
       <HomePage />
       <MenuPage />
+      <ContactPage />
     </>
   );
 }
