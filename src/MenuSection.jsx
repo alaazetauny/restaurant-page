@@ -1,4 +1,4 @@
-import DishCard from "./DishCard";
+import DishCard from "./components/dishes/DishCard";
 
 export default function MenuSection() {
   const categories = ["Vorspeisen", "Hauptgerichte", "Desserts"];

@@ -1,16 +1,18 @@
 import "./App.css";
-import ContactPage from "./ContactPage";
-import HomePage from "./HomePage";
-import MenuPage from "./MenuPage";
-import ReservationPage from "./ReservationPage";
+import Header from "./components/header/Header";
+import HeroSection from "./components/hero/HeroSection";
+import WelcomeSection from "./components/WelcomeSection";
+import DishCard from "./components/dishes/DishCard";
+import InfoSection from "./components/info/InfoSection";
 
 function App() {
   return (
     <>
-      <HomePage />
-      <MenuPage />
-      <ContactPage />
-      <ReservationPage />
+      <Header />
+      <HeroSection />
+      <WelcomeSection />
+      <DishCard />
+      <InfoSection />
     </>
   );
 }

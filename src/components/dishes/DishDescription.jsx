@@ -1,3 +1,3 @@
 export default function DishDescription({ description }) {
-  return <p>{description}</p>;
+  return <p className="text-center">{description}</p>;
 }
