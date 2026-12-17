@@ -2,6 +2,7 @@ import "./App.css";
 import ContactPage from "./ContactPage";
 import HomePage from "./HomePage";
 import MenuPage from "./MenuPage";
+import ReservationPage from "./ReservationPage";
 
 function App() {
   return (
@@ -9,6 +10,7 @@ function App() {
       <HomePage />
       <MenuPage />
       <ContactPage />
+      <ReservationPage />
     </>
   );
 }
